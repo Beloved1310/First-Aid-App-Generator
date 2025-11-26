@@ -1,0 +1,6 @@
+node_modules/
+.env
+llm_trace.log
+*.log
+.DS_Store
+

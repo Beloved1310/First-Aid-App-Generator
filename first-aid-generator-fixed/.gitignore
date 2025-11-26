@@ -1,0 +1,8 @@
+.env
+*.log
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+llm_trace.log
+

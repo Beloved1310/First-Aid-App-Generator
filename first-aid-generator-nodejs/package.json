@@ -1,0 +1,33 @@
+{
+  "name": "first-aid-generator-nodejs",
+  "version": "1.0.0",
+  "description": "Node.js implementation demonstrating ISOLATE, INSTRUMENT, VALIDATE, CONSTRAIN principles - addressing Python tooling mismatch",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "llm",
+    "genai",
+    "nodejs",
+    "observability",
+    "validation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "ajv": "^8.12.0",
+    "ajv-formats": "^2.1.1",
+    "crypto": "^1.0.1",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0"
+  }
+}
+
