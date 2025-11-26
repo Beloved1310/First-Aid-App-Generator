@@ -7,7 +7,7 @@ A Streamlit application that provides immediate first-aid guidance for emergency
 - 🚑 Emergency situation input with natural language processing
 - 🌍 Region-specific emergency contact information
 - 👶👨 Age-appropriate guidance (Child/Adult)
-- 🤖 AI-powered first-aid instructions via OpenAI API
+- 🤖 AI-powered first-aid instructions via GEMINI_API
 - ✅ Input validation and error handling
 - 📱 Mobile-responsive interface
 
@@ -19,9 +19,9 @@ A Streamlit application that provides immediate first-aid guidance for emergency
    pip install -r requirements.txt
    ```
 
-3. Set up your OpenAI API key:
+3. Set up your GEMINI_API key:
    - Copy `.env.example` to `.env`
-   - Add your OpenAI API key to the `.env` file
+   - Add your GEMINI_API_KEY API key to the `.env` file
    - Or enter it directly in the app's sidebar
 
 ## Usage
@@ -58,5 +58,5 @@ A Streamlit application that provides immediate first-aid guidance for emergency
 ## Requirements
 
 - Python 3.7+
-- OpenAI API key
+- GEMINI_API key
 - Internet connection
